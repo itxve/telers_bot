@@ -1,0 +1,15 @@
+# Rust / Cargo
+/target
+Cargo.lock.orig
+
+# 环境变量（含 BOT_TOKEN）
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp

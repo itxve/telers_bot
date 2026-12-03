@@ -1,0 +1,24 @@
+[package]
+name = "telers_bot"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+
+[[bin]]
+name = "telers_bot"
+path = "src/main.rs"
+
+[dependencies]
+# telers 目前只有预发布版，必须写全预发布号，写 "1.0" 拉不到
+telers = { version = "1.0.0-beta.10", features = ["full"] }
+tokio = { version = "1.36", features = ["macros", "rt"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+regex = "1"
+async-trait = "0.1"
+
+[dev-dependencies]
+serde_json = "1"
+
+[profile.dev]
+debug = false
